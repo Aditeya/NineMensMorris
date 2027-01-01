@@ -1,3 +1,5 @@
+> **Archived:** This repository is archived because it was meant for coursework or learning.
+
 # NineMensMorris
 
 Authors: Aditeya, Amal and Elton
